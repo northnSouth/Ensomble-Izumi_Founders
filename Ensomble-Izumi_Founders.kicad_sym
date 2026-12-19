@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "SODIMM_260_EdgeConnector"
+		(property "Value" "SODIMM-260_DDR4_Card_edge"
 			(at 4.826 1.524 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53,7 +53,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "SODIMM 260-pins edge connector, Jedec MO-310 Issue C compliant, 0.5mm pitch"
+		(property "Description" "SODIMM 260-pins edge connector, JEDEC MO-310 Issue C compliant (DDR4), 0.5mm pitch"
 			(at 25.146 -3.556 0)
 			(show_name yes)
 			(do_not_autoplace no)
