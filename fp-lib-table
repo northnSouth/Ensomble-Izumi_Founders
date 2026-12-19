@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Ensomble-Izumi_Founders") (type "KiCad") (uri "${KIPRJMOD}/Ensomble-Izumi_Founders.pretty") (options "") (descr ""))
+)
