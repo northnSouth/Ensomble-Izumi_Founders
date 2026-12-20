@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -672,6 +672,10 @@
     [
       "94a15c7e-f897-4d20-b055-746564256143",
       "Ensomble-Izumi_Founders"
+    ],
+    [
+      "bc61d5ef-f74c-4dd8-b546-3e8938f61e8d",
+      "Edge connector"
     ]
   ],
   "text_variables": {},

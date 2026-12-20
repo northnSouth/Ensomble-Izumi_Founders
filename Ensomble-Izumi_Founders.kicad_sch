@@ -4,7 +4,60 @@
 	(generator_version "10.0")
 	(uuid "94a15c7e-f897-4d20-b055-746564256143")
 	(paper "A4")
+	(title_block
+		(title "Top hierarchical view")
+		(date "2026-12-20")
+		(rev "A")
+		(company "Ensomble")
+		(comment 1 "Project: Izumi \"Founders\"")
+	)
 	(lib_symbols)
+	(sheet
+		(at 57.15 60.96)
+		(size 40.64 87.63)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 132 132 1)
+		)
+		(uuid "bc61d5ef-f74c-4dd8-b546-3e8938f61e8d")
+		(property "Sheetname" "Edge connector"
+			(at 57.15 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "edge_connector.kicad_sch"
+			(at 57.15 149.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Ensomble-Izumi_Founders"
+				(path "/94a15c7e-f897-4d20-b055-746564256143"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
